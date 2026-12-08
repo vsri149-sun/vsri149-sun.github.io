@@ -1,0 +1,106 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6488 >>
+stream
+0.34 0.25 0.62 rg BT /F2 25 Tf 1 0 0 1 43 782 Tm (SRI VARSHA N) Tj ET
+0.08 0.4 0.46 rg BT /F2 10 Tf 1 0 0 1 44 766 Tm (FULL STACK WEB DEVELOPER) Tj ET
+0.09 0.11 0.18 rg BT /F2 8.3 Tf 1 0 0 1 356 794.7 Tm (vsri78992@gmail.com) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 356 781.2 Tm (Gudiyattam, Tamil Nadu, India) Tj ET
+0.34 0.25 0.62 rg BT /F1 7.4 Tf 1 0 0 1 356 767.6 Tm (linkedin.com/in/srivarsha-n) Tj ET
+0.34 0.25 0.62 rg BT /F1 7.4 Tf 1 0 0 1 356 755.6 Tm (github.com/vsril49-sun) Tj ET
+0.08 0.4 0.46 RG 0.7 w 43 745 m 552 745 l S
+0.34 0.37 0.45 rg BT /F1 8.3 Tf 1 0 0 1 43 725.7 Tm (Motivated Computer Applications student with an 8.2 CGPA and hands-on web development experience. Builds) Tj ET
+0.34 0.37 0.45 rg BT /F1 8.3 Tf 1 0 0 1 43 713.7 Tm (dynamic web applications with authentication, REST APIs and responsive user interfaces. Passionate about) Tj ET
+0.34 0.37 0.45 rg BT /F1 8.3 Tf 1 0 0 1 43 701.7 Tm (creative digital solutions and continuous learning.) Tj ET
+0.08 0.4 0.46 rg BT /F2 9.2 Tf 1 0 0 1 43 681.8 Tm (EDUCATION) Tj ET
+0.78 0.8 0.84 RG 0.7 w 43 676 m 288 676 l S
+0.09 0.11 0.18 rg BT /F2 8.7 Tf 1 0 0 1 43 659.3 Tm (Bachelor of Computer Applications) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 43 648.2 Tm (Marudhar Kesari Jain College for Women -) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 43 638 Tm (2024-2027 - CGPA: 8.2/10) Tj ET
+0.09 0.11 0.18 rg BT /F2 8.7 Tf 1 0 0 1 43 621.9 Tm (HSC - 2024) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 43 610.8000000000001 Tm (Thiruvalluvar Higher Secondary School -) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 43 600.6000000000001 Tm (57.5%) Tj ET
+0.09 0.11 0.18 rg BT /F2 8.7 Tf 1 0 0 1 43 584.5 Tm (SSLC - 2022) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 43 573.4000000000001 Tm (Thiruvalluvar Higher Secondary School -) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 43 563.2 Tm (66.4%) Tj ET
+0.08 0.4 0.46 rg BT /F2 9.2 Tf 1 0 0 1 43 545.6 Tm (TECHNICAL SKILLS) Tj ET
+0.78 0.8 0.84 RG 0.7 w 43 539.8000000000001 m 288 539.8000000000001 l S
+0.34 0.37 0.45 rg BT /F1 8 Tf 1 0 0 1 43 523.8000000000001 Tm (Frontend: HTML, CSS, JavaScript, React.js) Tj ET
+0.34 0.37 0.45 rg BT /F1 8 Tf 1 0 0 1 43 510.80000000000007 Tm (Backend: Node.js, Express.js, PHP, REST APIs) Tj ET
+0.34 0.37 0.45 rg BT /F1 8 Tf 1 0 0 1 43 497.80000000000007 Tm (Database: MySQL, MongoDB) Tj ET
+0.34 0.37 0.45 rg BT /F1 8 Tf 1 0 0 1 43 484.80000000000007 Tm (Tools: GitHub, Visual Studio Code, Power BI) Tj ET
+0.08 0.4 0.46 rg BT /F2 9.2 Tf 1 0 0 1 43 468.6000000000001 Tm (PROJECTS) Tj ET
+0.78 0.8 0.84 RG 0.7 w 43 462.80000000000007 m 288 462.80000000000007 l S
+0.09 0.11 0.18 rg BT /F2 8.7 Tf 1 0 0 1 43 446.1000000000001 Tm (Student Grading System) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 43 435.00000000000006 Tm (PHP - MySQL) Tj ET
+0.34 0.37 0.45 rg BT /F1 8 Tf 1 0 0 1 43 422.6000000000001 Tm (Web-based grading system with separate Admin,) Tj ET
+0.34 0.37 0.45 rg BT /F1 8 Tf 1 0 0 1 43 411.6000000000001 Tm (Teacher and Student roles.) Tj ET
+0.09 0.11 0.18 rg BT /F2 8.7 Tf 1 0 0 1 43 391.9000000000001 Tm (Food Delivery Application) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 43 380.80000000000007 Tm (React - Node.js - MongoDB - JWT) Tj ET
+0.34 0.37 0.45 rg BT /F1 8 Tf 1 0 0 1 43 368.4000000000001 Tm (Responsive food delivery application with) Tj ET
+0.34 0.37 0.45 rg BT /F1 8 Tf 1 0 0 1 43 357.4000000000001 Tm (JWT-based authentication.) Tj ET
+0.08 0.4 0.46 rg BT /F2 9.2 Tf 1 0 0 1 311 681.8 Tm (INTERNSHIPS) Tj ET
+0.78 0.8 0.84 RG 0.7 w 311 676 m 552 676 l S
+0.09 0.11 0.18 rg BT /F2 8.7 Tf 1 0 0 1 311 659.3 Tm (Data Science Intern - Apr-May 2026) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 311 648.2 Tm (SIIT Technologies Pvt Ltd) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 633.0999999999999 Tm (- Developed a registration form using) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 623.0999999999999 Tm (HTML, Apache and MySQL.) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 611.0999999999999 Tm (- Built an AI-powered chatbot using) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 601.0999999999999 Tm (Python and HTML.) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 589.0999999999999 Tm (- Created Power BI reports and) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 579.0999999999999 Tm (dashboards.) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 567.0999999999999 Tm (- Performed movie rating analysis using) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 557.0999999999999 Tm (Pandas and Matplotlib.) Tj ET
+0.09 0.11 0.18 rg BT /F2 8.7 Tf 1 0 0 1 311 542.0999999999999 Tm (Python Intern - May-Jun 2025) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.8 Tf 1 0 0 1 311 531 Tm (FugenTech, Bengaluru) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 515.9 Tm (- Completed a 30-day Python Masterclass.) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 504.90000000000003 Tm (- Practised programming, functions,) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.7 Tf 1 0 0 1 315 494.90000000000003 Tm (loops, data structures and OOP concepts.) Tj ET
+0.08 0.4 0.46 rg BT /F2 9.2 Tf 1 0 0 1 311 480.40000000000003 Tm (CERTIFICATIONS) Tj ET
+0.78 0.8 0.84 RG 0.7 w 311 474.6 m 552 474.6 l S
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 459 Tm (Advanced MERN Development - Infosys) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 449.5 Tm (Springboard \(2026\)) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 438 Tm (Full Stack Development - NoviTech \(2026\)) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 426.5 Tm (MongoDB Basics - MongoDB University \(2026\)) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 415 Tm (AI Fundamentals - IBM \(2026\)) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 403.5 Tm (Getting Started with Generative AI - IBM) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 394 Tm (\(2026\)) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 382.5 Tm (Soft Skill Development - NPTEL \(2026\)) Tj ET
+0.08 0.4 0.46 rg BT /F2 9.2 Tf 1 0 0 1 311 367.40000000000003 Tm (ACHIEVEMENTS) Tj ET
+0.78 0.8 0.84 RG 0.7 w 311 361.6 m 552 361.6 l S
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 346 Tm (Popular Database Management System - Mind) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 336.5 Tm (Luster) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 325 Tm (Git & GitHub Introduction - Infosys) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 315.5 Tm (Springboard) Tj ET
+0.34 0.37 0.45 rg BT /F1 7.6 Tf 1 0 0 1 311 304 Tm (Data Literacy - IBM SkillsBuild) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6936
+%%EOF
